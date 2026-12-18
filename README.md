@@ -39,12 +39,21 @@ R7DE Office Repositorio, ed25519, solo firma, vence 2029-12-17
 
 ## Actualizar
 
-Desde r7de-office, con la clave privada en el llavero:
+Desde r7de-office, con la clave privada en `GNUPGHOME` y su huella en
+`FIRMA` (pasos completos en `docs/desarrollo.md` de r7de-office):
 
 ```sh
-scripts/build-deb.sh
-FIRMA=7192E386A3D51AA8EBC57F1CD556A19D78F1A2F2 scripts/publicar-apt.sh ../r7de-office-apt
+cd r7de-office
+rm -rf target/debian && NATIVE=1 scripts/build-deb.sh
+scripts/publicar-apt.sh ../r7de-office-apt
+cd ../r7de-office-apt && git add -A && git commit -m "R7DE Office X.Y.Z" && git push
 ```
 
-Después commit y push de este repositorio. Licencia del software: MIT (ver
+La parte privada de la clave actual (`7192…A2F2`) no está guardada: la
+próxima publicación va con una clave nueva, keyring 2
+(`KEYVERSION=2 scripts/build-keyring.sh` y `NUEVA_CLAVE=1
+scripts/publicar-apt.sh … target/debian/*.deb`); después hay que poner acá
+la huella nueva.
+
+Licencia del software: MIT (ver
 r7de-office).
