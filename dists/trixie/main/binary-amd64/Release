@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: R7DE Office
+Label: R7DE Office
+Architecture: amd64
+Description: R7DE Office para Debian 13 (trixie)

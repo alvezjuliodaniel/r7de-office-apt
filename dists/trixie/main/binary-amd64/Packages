@@ -1,0 +1,61 @@
+Package: r7-pdf
+Version: 0.1.64-1
+Architecture: amd64
+Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
+Installed-Size: 4778
+Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), poppler-utils, qpdf
+Recommends: xdg-desktop-portal, cups-client, libreoffice-style-colibre
+Priority: optional
+Section: text
+Filename: pool/main/r/r7-pdf/r7-pdf_0.1.64-1_amd64.deb
+Size: 1649412
+SHA256: 257cd412e8f04279f6559d26fa3e3efb0ed4e3999fa6041cdf77355527b6a018
+SHA1: 2bfb89845500598ab4e9d3688aef24e03d8b2bdd
+MD5sum: 3b4f9407263d2966c3e23ba9fbb529c0
+Description: Visor de PDF de R7DE
+ Visor de PDF de R7DE Office (r7-pdf) con cinta: documentos en pestañas,
+ páginas continuas, zoom, búsqueda, seleccionar y copiar texto, resaltar,
+ subrayar, tachar y notas, girar, eliminar, extraer, mover e insertar páginas,
+ combinar documentos, deshacer y rehacer y guardar. Dibuja con poppler-utils y
+ hace los cambios con qpdf sobre copias de trabajo.
+
+Package: r7de-office
+Version: 0.1.64-1
+Architecture: amd64
+Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
+Installed-Size: 5288
+Depends: libc6 (>= 2.39), libreoffice-calc-nogui | libreoffice-calc, libreoffice-impress-nogui | libreoffice-impress, libreoffice-style-colibre, libreoffice-writer-nogui | libreoffice-writer, libxkbcommon0 (>= 0.5.0)
+Recommends: r7-pdf, libreoffice-l10n-es, hunspell-es, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, xdg-desktop-portal, cups-client
+Priority: optional
+Section: editors
+Filename: pool/main/r/r7de-office/r7de-office_0.1.64-1_amd64.deb
+Size: 1832864
+SHA256: 9e98c301fc42c0861c5020e93cc566e67ce89888d35801e1aac8635238d70a4f
+SHA1: 8d3d72d4534c4a9588935d7ca234d5718952c642
+MD5sum: 8e3426397556a8b3a4f1eef83bb41549
+Description: R7DE Office: Writer, Calc e Impress con cinta sobre el motor de LibreOffice
+ R7DE Office: procesador de texto (R7DE Writer), hoja de cálculo (R7DE Calc) y
+ presentaciones (R7DE Impress) con cinta de opciones, vista Backstage, barra de
+ acceso rápido y zoom en la barra de estado. Abre y guarda .docx, .xlsx y .pptx
+ (también .doc, .xls, .ppt y OpenDocument) con el motor de LibreOffice cargado
+ por LibreOfficeKit, en un solo proceso para los tres programas. El visor de PDF
+ de la suite es r7-pdf.
+
+Package: r7de-office-archive-keyring
+Version: 1
+Architecture: all
+Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
+Priority: optional
+Section: misc
+Filename: pool/main/r/r7de-office-archive-keyring/r7de-office-archive-keyring_1_all.deb
+Size: 2380
+SHA256: ab757ef3dc48a65bbbed9892a84856d7484f2cb1adaef2dc0a5c320587ecea2b
+SHA1: 631b1289957d6f383933360ceb06899f4254793b
+MD5sum: 1dbcdbf1d9a498e5076caf4f0285e086
+Description: Clave GPG del repositorio apt de R7DE Office
+ Instala la clave pública con la que se firma el repositorio de R7DE Office
+ (r7de-office y r7-pdf) en
+ /usr/share/keyrings/r7de-office-archive-keyring.gpg y el origen en
+ /etc/apt/sources.list.d/r7de-office.sources. Al cambiar la clave, una
+ versión nueva de este paquete la reemplaza sin tocar nada a mano.
+
