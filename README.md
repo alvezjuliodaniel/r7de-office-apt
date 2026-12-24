@@ -13,11 +13,10 @@ repositorio de R7DE (r7de-apt) y se firma con otra clave.
 
 ## Estado
 
-Privado por ahora: apt no lo puede leer hasta que el repositorio sea público
-y tenga GitHub Pages activado (Settings › Pages › rama `main`, carpeta `/`).
-La dirección que instala el keyring ya es la de Pages.
+Público, servido con GitHub Pages desde `main`. Última publicación: R7DE
+Office 0.2.2 (2026-12-24), keyring 2. `r7-pdf` sigue en 0.1.64.
 
-## Instalar (cuando sea público)
+## Instalar
 
 ```sh
 curl -fsSLO https://alvezjuliodaniel.github.io/r7de-office-apt/r7de-office-archive-keyring.deb
@@ -33,8 +32,8 @@ El keyring deja la clave en
 ## Clave de firma
 
 ```
-7192 E386 A3D5 1AA8 EBC5  7F1C D556 A19D 78F1 A2F2
-R7DE Office Repositorio, ed25519, solo firma, vence 2029-12-17
+6D04 2105 85D9 22E6 6497  3667 9C1E E4C6 D16A 1541
+R7DE Office Repositorio, ed25519, solo firma, vence 2029-12-23
 ```
 
 ## Actualizar
@@ -49,11 +48,9 @@ scripts/publicar-apt.sh ../r7de-office-apt
 cd ../r7de-office-apt && git add -A && git commit -m "R7DE Office X.Y.Z" && git push
 ```
 
-La parte privada de la clave actual (`7192…A2F2`) no está guardada: la
-próxima publicación va con una clave nueva, keyring 2
-(`KEYVERSION=2 scripts/build-keyring.sh` y `NUEVA_CLAVE=1
-scripts/publicar-apt.sh … target/debian/*.deb`); después hay que poner acá
-la huella nueva.
+Desde el 2026-12-24 se firma con esta clave (keyring 2); la privada vive solo
+en la máquina de Julio (`~/.r7de-office-gnupg`). Si tenías el keyring 1,
+volvé a instalar `r7de-office-archive-keyring.deb` como en «Instalar».
 
 Licencia del software: MIT (ver
 r7de-office).

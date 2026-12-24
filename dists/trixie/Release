@@ -2,19 +2,19 @@ Origin: R7DE Office
 Label: R7DE Office
 Suite: stable
 Codename: trixie
-Date: Fri, 18 Dec 2026 00:20:05 UTC
+Date: Thu, 24 Dec 2026 12:40:27 UTC
 Architectures: amd64
 Components: main
 Description: R7DE Office para Debian 13 (trixie)
 MD5Sum:
- c5461563b147cbdd6b2966ab8c27813e 3049 main/binary-amd64/Packages
- f735667dd31fab9579571273e89a2b57 1440 main/binary-amd64/Packages.gz
+ 6d5cf5d61f5da7f9f7a3237602c73f4b 3164 main/binary-amd64/Packages
+ c23d70a3a5a870e1fba30d05bbf54440 1502 main/binary-amd64/Packages.gz
  89479119faa39b50f2122cfb93ca7b4f 140 main/binary-amd64/Release
 SHA1:
- d173f9d576e3804e5e834892677b70cb9f2b3fa9 3049 main/binary-amd64/Packages
- c6cc41511930ed714eb589ae7d2751aa6b2878b8 1440 main/binary-amd64/Packages.gz
+ 1cc4dab708540daf07bc5efe4cc4073ca888cb1f 3164 main/binary-amd64/Packages
+ 51aea0b3891d210975e42e1959d1fa8f731380ec 1502 main/binary-amd64/Packages.gz
  c2fd3ac096b1820e62323c089e247bfe8d0bf544 140 main/binary-amd64/Release
 SHA256:
- e3707c172cd39dbbfa6091135c4fa9f5576aa07c1fac1a689be7b1c687ce84bd 3049 main/binary-amd64/Packages
- 40a238f0ce758e49ef90ffdabdb40d4030b86553538a856c2eaed6aa342c11a4 1440 main/binary-amd64/Packages.gz
+ a0dfd4269ef9fc46f35d05d4ecb7ad49353a6e66a9743ac68066dfcd9df38744 3164 main/binary-amd64/Packages
+ 9d5db1ca6efd06ddf9758aecb7bd9d07da0ee033d283ef8d3051ffd12597d7ed 1502 main/binary-amd64/Packages.gz
  9e199aa8974626e46f76d56a756750093078b7cc8f15eaf35b148b3ff3212b67 140 main/binary-amd64/Release

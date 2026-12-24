@@ -20,41 +20,41 @@ Description: Visor de PDF de R7DE
  hace los cambios con qpdf sobre copias de trabajo.
 
 Package: r7de-office
-Version: 0.1.64-1
+Version: 0.2.2-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5288
-Depends: libc6 (>= 2.39), libreoffice-calc-nogui | libreoffice-calc, libreoffice-impress-nogui | libreoffice-impress, libreoffice-style-colibre, libreoffice-writer-nogui | libreoffice-writer, libxkbcommon0 (>= 0.5.0)
-Recommends: r7-pdf, libreoffice-l10n-es, hunspell-es, fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2 | fonts-liberation, xdg-desktop-portal, cups-client
+Installed-Size: 6751
+Depends: fonts-crosextra-caladea, fonts-crosextra-carlito, libc6 (>= 2.39), libreoffice-calc-nogui | libreoffice-calc, libreoffice-impress-nogui | libreoffice-impress, libreoffice-script-provider-python, libreoffice-style-colibre, libreoffice-writer-nogui | libreoffice-writer, libxkbcommon0 (>= 0.5.0)
+Recommends: r7-lector, libreoffice-l10n-es, hunspell-es, mythes-es, libreoffice-math-nogui | libreoffice-math, fonts-liberation2 | fonts-liberation, xdg-desktop-portal, cups-client, grim, slurp
 Priority: optional
 Section: editors
-Filename: pool/main/r/r7de-office/r7de-office_0.1.64-1_amd64.deb
-Size: 1832864
-SHA256: 9e98c301fc42c0861c5020e93cc566e67ce89888d35801e1aac8635238d70a4f
-SHA1: 8d3d72d4534c4a9588935d7ca234d5718952c642
-MD5sum: 8e3426397556a8b3a4f1eef83bb41549
+Filename: pool/main/r/r7de-office/r7de-office_0.2.2-1_amd64.deb
+Size: 2250448
+SHA256: 949727fce3672066918179421ac3cce234d1d5bc7dafbe54fdbf15254678d0b3
+SHA1: dad644fd9122016ee06135128bf6fa2e663154e2
+MD5sum: e022f2e09274a06d8c022c05b92a4a13
 Description: R7DE Office: Writer, Calc e Impress con cinta sobre el motor de LibreOffice
  R7DE Office: procesador de texto (R7DE Writer), hoja de cálculo (R7DE Calc) y
  presentaciones (R7DE Impress) con cinta de opciones, vista Backstage, barra de
  acceso rápido y zoom en la barra de estado. Abre y guarda .docx, .xlsx y .pptx
  (también .doc, .xls, .ppt y OpenDocument) con el motor de LibreOffice cargado
- por LibreOfficeKit, en un solo proceso para los tres programas. El visor de PDF
- de la suite es r7-pdf.
+ por LibreOfficeKit, en un solo proceso para los tres programas. Los PDF que
+ exporta se abren con el Lector de PDF de R7DE.
 
 Package: r7de-office-archive-keyring
-Version: 1
+Version: 2
 Architecture: all
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Priority: optional
 Section: misc
-Filename: pool/main/r/r7de-office-archive-keyring/r7de-office-archive-keyring_1_all.deb
-Size: 2380
-SHA256: ab757ef3dc48a65bbbed9892a84856d7484f2cb1adaef2dc0a5c320587ecea2b
-SHA1: 631b1289957d6f383933360ceb06899f4254793b
-MD5sum: 1dbcdbf1d9a498e5076caf4f0285e086
+Filename: pool/main/r/r7de-office-archive-keyring/r7de-office-archive-keyring_2_all.deb
+Size: 2368
+SHA256: a29fad9adf40fdcce0e681d96d0a7e65a8b50d82dfb0229fb507f78bb530ffba
+SHA1: a3a809131f354718872673f18a33ba4bc2ff2e1e
+MD5sum: 80e0365936b640daec330a1069b60411
 Description: Clave GPG del repositorio apt de R7DE Office
  Instala la clave pública con la que se firma el repositorio de R7DE Office
- (r7de-office y r7-pdf) en
+ (r7de-office) en
  /usr/share/keyrings/r7de-office-archive-keyring.gpg y el origen en
  /etc/apt/sources.list.d/r7de-office.sources. Al cambiar la clave, una
  versión nueva de este paquete la reemplaza sin tocar nada a mano.
